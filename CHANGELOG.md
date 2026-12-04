@@ -1,3 +1,9 @@
+## v6.1.8 (2026-12-04)
+
+### Fix
+
+- **deps**: update dependency uv to v0.13.12
+
 ## v6.1.7 (2026-11-26)
 
 ### Fix
