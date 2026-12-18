@@ -1,3 +1,9 @@
+## v6.2.0 (2026-12-18)
+
+### Feat
+
+- **deps**: update dependency uv to v0.14.0
+
 ## v6.1.11 (2026-12-13)
 
 ### Fix
